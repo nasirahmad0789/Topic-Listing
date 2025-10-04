@@ -1,0 +1,133 @@
+.main_contact{
+    margin: 4rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.main_contact .form_contact{
+    width: 468px;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.main_contact .form_contact *{
+    padding: 1.2rem 1rem;
+    border-radius: 30px;
+
+}
+
+.main_contact .form_contact textarea{
+    margin: 1rem 0;
+    height: 18vh;
+    border: 1px solid #a2a2a2;
+}
+
+.main_contact .form_contact .name_input{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 1rem 0;
+
+}
+
+.main_contact .form_contact .name_input *{
+    width: 49%;
+}
+
+.main_contact .form_contact input[type="submit"]{
+    border-width: 0;
+    margin-left: 75%;
+    font-size: 1rem;
+    background-color: #80d0c7;
+    width: 25%;
+}
+
+.main_contact .form_contact .heading_form{
+    padding: 0;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+
+.main_contact .form_contact input[type="text"]{
+    border: 1px solid #a2a2a2;
+}
+
+
+.main_contact .center{
+    display: flex;
+    flex-direction: column;
+    width: 448px;
+    margin-left: 3rem;
+    margin-right: 1rem;
+    margin-top: 2rem;
+}
+
+.main_contact .center video{
+    width: 97%;
+    border-radius: 30px;
+}
+
+.main_contact .center h2{
+    margin-top: 2rem;
+}
+
+.main_contact .center h3{
+    margin-top: 1rem;
+    color: gray;
+    font-weight: 600;
+}
+
+
+@media screen and (max-width:990px){
+    .main_contact{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main_contact .form_contact{
+        width: 720px;
+        margin-bottom: 3rem;
+    }
+    
+    
+    .main_contact .center{
+        width: 720px;
+
+    }
+
+    .main_contact .form_contact input[type="submit"]{
+        width: 100%;
+        margin-left: 0;
+    }
+
+}
+@media screen and (max-width:780px){
+    .main_contact .form_contact{
+        width: 530px;
+    }
+    
+    
+    .main_contact .center{
+        width: 530px;
+
+    }
+}
+
+@media screen and (max-width:580px){
+    .main_contact .form_contact ,.main_contact .center{
+        width: 95%;
+    }
+}
+
+
+
+
+
+
+

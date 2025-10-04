@@ -1,0 +1,820 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Open Sans', sans-serif;
+}
+
+.header-main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.header a{
+    text-decoration: none;
+    color: #fff;
+    margin: 0 1rem;
+    font-weight: 100;
+    font-size: 13px;
+}
+
+a:hover{
+    color: #13547a;
+}
+
+.header-main .header{
+    width: 100%;
+    height: 12vh;
+    background: linear-gradient(to right, #13547a, #80d0c7);
+    position: fixed;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0 2rem;
+    border-bottom: 0.1px solid #7fffd4;
+}
+
+
+#links .options-parent{
+    position: relative;
+}
+
+
+#links .options{
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+    position: absolute;
+    left: 68%;
+    top: 8.5vh;
+    visibility: hidden;
+    
+}
+
+#options-parent:hover + .options, .options:hover {
+        visibility: visible !important;
+        transition-delay: 0s;
+    }
+
+.options{
+    transition-delay: 100ms;
+}
+
+
+#links .options a{
+    color: #000000;
+    margin: 0;
+    padding: 0.4rem;
+    /* margin-bottom: 0.4rem; */
+}
+
+
+
+.header-main .search #image_search{
+    margin-left: 0.5rem;
+    width: 25px;
+}
+
+
+
+
+.header-main .search{
+    margin-top: 10vh;
+    width: 100%;
+    height: 60vh;
+    background-color: #13547a;
+    background: linear-gradient(to right, #13547a, #80d0c7);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem 0;
+}
+
+.search .text{
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.search .text h1{
+    color: #fff;
+    font-size: 55px;
+    margin-bottom: 0.8rem;
+}
+
+.search .text p{
+    font-size: 22px;
+    color: #13547a;
+    font-weight: 600;
+}
+
+.search .search-container{
+    display: flex;
+    background-color: #fff;
+    width: 735px;
+    border-radius: 40px;
+    padding: 0.5rem 0.5rem;
+
+}
+
+.search .search-container input{
+    width: 70%;
+    margin: 0 1rem;
+    font-size: 18px;
+    border-width: 0;
+}
+
+.search button{
+    width: 150px;
+    padding: 0.8rem 1rem;
+    background-color: #80d0c7;
+    color: white;
+    border-radius: 30px;
+    border-width: 0;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+
+
+.header-main .cards{
+    width: 100%;
+    height: 60vh;
+    background-color: #80d0c7;
+    border-radius: 0 0 80px 80px;
+    display: flex;
+    justify-content:center;
+}
+
+.header-main .web{
+    width: 350px;
+    background-color: #fff;
+    margin-right: 1rem;
+    width: 296px;
+}
+
+.header-main .finance{
+    width: 496px;
+    background-color: #fff;
+    
+    background: linear-gradient(to top, rgba(17, 51, 119, 0.7), rgb(128, 208, 199, 0.8)), url(./images/businesswoman-using-tablet-analysis.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.header-main .web, .header-main .finance{
+    margin-top: -100px;
+    height: 60vh;
+    border-radius: 30px;
+    padding: 2rem;
+}
+
+.header-main  #head_web_card{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.header-main #head_web_card span{
+    height: 30px;
+    width: 30px;
+    padding-top: 0.4rem;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #00B0FF;
+    color: white;
+    font-weight: 600;
+}
+
+.header-main .web p{
+    width: 100%;
+    font-size: 20px;
+    color: gray;
+}
+
+.header-main .web img{
+    margin-top: 3rem;
+    width: 100%;
+}
+
+.header-main .finance .top p{
+    margin-bottom: 3rem;
+    width: 100%;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.header-main .finance button{
+    border-radius: 30px;
+    border-width: 0;
+    padding: 0.6em 1.2rem;
+    background-color: #80d0c7;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.header-main .finance .icons{
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-main .finance .icons div{
+    width: 70%;
+    display: flex;
+    align-items: center;
+}
+
+
+.header-main .finance .icons a{
+    text-decoration: none;
+    color: white;
+    padding: 1rem;
+}
+
+.brows_jops_container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brows_jops_container .header_brows{
+    font-size: 45px;
+    width: 100%;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.brows_jops_container .nav_brows{
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+}
+
+.brows_jops_container .nav_brows a{
+    text-decoration: none;
+    color: gray;
+    padding-bottom: 0.2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin: 0 1rem;
+    font-size: 1rem;
+    border-bottom: 1px solid gray;
+    height: 2rem;
+}
+
+.brows_jops_container .nav_brows a:nth-child(1){
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.brows_jops_container .nav_brows a:hover{
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+
+.brows_jops_container .cards_brows{
+    width: 100%;
+    /* height: 60vh; */
+    border-radius: 0 0 80px 80px;
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    /* padding-left: 6.5%; */
+    /* justify-items: center; */
+}
+
+.brows_jops_container .web{
+    width: 300px;
+    height: 60vh;
+    border-radius: 30px;
+    padding: 2rem;
+    margin: 1rem 0.7rem;
+    box-shadow: 1px 1px 30px lightgray;
+}
+
+.brows_jops_container .web img{
+    width: 100%;
+}
+
+
+
+.brows_jops_container  #head_web_card{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.brows_jops_container #head_web_card span{
+    height: 30px;
+    width: 30px;
+    padding-top: 0.4rem;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #00B0FF;
+    color: white;
+    font-weight: 600;
+}
+
+.brows_jops_container .web p{
+    margin-bottom: 3rem;
+    width: 100%;
+    font-size: 18px;
+    color: gray;
+}
+
+
+
+.brows_jops_container .web:nth-child(3) p{
+    margin-bottom: 0;
+    width: 100%;
+    font-size: 18px;
+    color: gray;
+}
+
+
+.brows_jops_container .web h1{
+    font-size: 25px;
+}
+
+
+.howdoes{
+    margin-top: 6rem;
+
+    background: linear-gradient(to top, rgba(17, 51, 119, 0.7), rgb(128, 208, 199, 0.8)), url(./images/colleagues-working-cozy-office-medium-shot.jpg);
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+.howdoes #head_how{
+    width: 100%;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 5rem;
+    font-size: 45px;
+    color: white;
+}
+
+.howdoes .detail_how{
+    display: flex;
+    width: 776px;
+}
+
+
+.howdoes .paragraphs{
+    width: 70%;
+    margin-left: 2rem;
+    text-align: left;
+    color: white;
+    line-height: 2.5rem;
+
+}
+
+.howdoes .paragraphs p{
+    font-size: 20px;
+}
+
+.howdoes .paragraphs #second_head, .howdoes .paragraphs #third_head{
+    margin-top: 3rem;
+}
+
+.howdoes .paragraphs h1{
+    margin-bottom: 0.7rem;
+}
+
+.howdoes .side_bar_icons{
+    width: 10%;
+    /* height: 100vh; */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 8rem;
+}
+
+
+.howdoes .side_bar_icons .circle{
+    border-radius: 130px;
+    width: 100px;
+    height: 13vh;
+    background-color: #80d0c7;
+    
+}
+
+
+.howdoes .side_bar_icons .straight{
+    width: 8px;
+    flex-grow: 1;
+    background-color: #80d0c7;
+}
+
+
+
+
+.howdoes .detail_how{
+    margin-bottom: 5rem;
+}
+
+
+
+.howdoes .want_learn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5rem;
+}
+
+.howdoes .want_learn h3{
+    color: white;
+    margin-right: 1rem;
+}
+
+.howdoes .want_learn button{
+    padding: 0.7rem 1rem;
+    background-color: transparent;
+    border-color: #7fffd4;
+    color: #7fffd4;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.frequently{
+    display: flex;
+    flex-direction: column;
+    padding: 5rem 3rem;
+    padding-bottom: 2rem;
+}
+
+.frequently img{
+    width: 40%;
+    margin-right: 7%;
+}
+
+.frequently #head_frequently{
+    width: 40%;
+    font-size: 45px;
+    
+}
+
+.frequently .content_frequently{
+    display: flex;
+    align-items: center;
+}
+
+.frequently .buttons_frequently{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+}
+
+.frequently button{
+    width: 90%;
+    padding: 1.2rem 2rem;
+    border-radius: 40px;
+    border-width: 0;
+    text-align: left;
+    font-size: 23px;
+    background-color: white;
+
+}
+
+.frequently button:nth-child(1){
+    border: 5px solid #80d0c7;
+}
+
+.getintouch{
+    margin: 4rem 0;
+    background-color: #f0f8ff;
+    padding-top: 3rem;
+}
+
+.getintouch .head_get{
+    width: 100%;
+    font-size: 2rem;
+    text-align: center;
+    
+}
+
+.container-content-get{
+    display: flex;
+    width: 60%;
+}
+
+.getintouch .content_get{
+    display: flex;
+    padding:3rem;
+    align-items: center;
+}
+
+
+.getintouch .content_get video{
+    width: 40%;
+    border-radius: 30px;
+    margin-right: 3rem;
+}
+
+.getintouch .head_offic{
+    width: 48%;
+    margin-right: 3rem;
+}
+
+.getintouch .head_offic p{
+    padding: 1rem 0;
+    border-bottom: 1px solid gray;
+    margin-bottom: 0.5rem;
+}
+
+.getintouch .head_offic span{
+    display: inline-block;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.4rem;
+}
+
+.getintouch .head_offic span h4{
+    color: #80d0c7;
+}
+
+
+footer{
+    width: 100%;
+    display: flex;
+    padding: 3rem 5rem;
+    padding-bottom: 7rem;
+}
+
+footer *{
+    max-width: 100%;
+}
+
+footer .all_info_foot{
+    display: flex;
+    justify-content: space-evenly;
+    flex-grow: 1;
+}
+
+footer .info_foot{
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+footer .resources{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+footer .resources a{
+    text-decoration: none;
+    padding: 0.2rem 0;
+    color: #80d0c7;
+    width: 100%;
+}
+
+footer .resources h2{
+    margin-bottom: 0.5rem;
+}
+
+
+footer button{
+    margin-bottom: 3rem;
+    padding: 0.5rem 1.1rem;
+    border-width: 0;
+    background-color: #80d0c7;
+    color: white;
+    font-size: 17px;
+    border-radius: 5px;
+}
+
+footer .detail_foot p:nth-child(4){
+    margin-top: 2rem;
+}
+
+.bottm_line{
+    width: 100;
+    height: 3vh;
+    background-color: #80d0c7;
+}
+
+@media screen and (max-width:990px) {
+
+    footer .all_info_foot{
+    justify-content: space-between;}
+    footer{
+        flex-direction: column;
+    }
+    footer .head_foot{
+        margin-bottom: 2rem;
+        width: 720%;
+    }
+    .all_info_foot{
+        justify-content: space-between;
+        width: 720px;
+    }
+    .all_info_foot .info_foot{
+        width: 564px;
+    }
+    .frequently button{
+        width: 100%;
+     }
+    .buttons_frequently{
+        width: 90%;
+        margin-top: 2rem;
+    }
+    .content_frequently{
+        flex-direction: column;
+    }
+    .content_frequently img{
+    width: 80%;
+    }
+    .frequently #head_frequently{
+    width: 70%;
+    font-size: 35px;
+    text-align: center;
+    
+        }
+    .howdoes .detail_how{
+    width: 776px;
+    }
+    .header-main #links{
+        visibility: hidden;
+    }
+
+    .header-main .cards{
+        flex-direction: column;
+        align-items: center;
+        height: 145vh;
+    }
+
+    .header-main .cards .web{
+        width: 696px;
+        height: 60vh;
+        margin-top: -80px;
+    }
+
+    .header-main .cards .web img{
+        width: 70%;
+        margin: 0;
+        margin-left: 15%;
+    }
+
+    .search .search-container{
+        width: 696px;
+    }
+
+    .header-main .cards .finance{
+        margin-top: 2rem;
+        width: 696px;
+    }
+
+
+    
+
+    .brows_jops_container .nav_brows a{
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        margin: 0 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .brows_jops_container .cards_brows .web{
+        width: 330px;
+
+    }
+
+    .content_get{
+        flex-direction: column;
+    }
+
+    .getintouch .content_get video{
+        margin: 0;
+        margin-bottom: 3rem;
+        width: 520px;
+    }
+
+    .container-content-get{
+        width: 720px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .container-content-get .head_offic{
+        margin: 0;
+        width: 48%;
+        margin-bottom: 2rem;
+    }
+
+ }
+
+
+@media screen and (max-width:780px){
+    .all_info_foot{
+        flex-direction: column;
+    }
+    .all_info_foot .info_foot{
+        margin-bottom: 2rem;
+    }
+    .container-content-get{
+        flex-direction: column;
+        width: 520px;
+    }
+    .container-content-get .head_offic{
+        width: 100%;
+    }
+    .frequently #head_frequently{
+    width: 100%;
+    }
+    
+    .howdoes .detail_how{
+    width: 516px;
+    }
+    .howdoes .detail_how .side_bar_icons{
+        padding-bottom: 15rem;
+    }
+    .header-main .cards .web{
+        width: 516px;
+    }
+        .search .search-container{
+        width: 516px;
+    }
+
+    .header-main .cards .finance{
+        margin-top: 2rem;
+        width: 516px;
+    }
+    .brows_jops_container .cards_brows .web{
+        width: 480px;
+
+    }
+}
+
+
+@media screen and (max-width:580px){
+    .header-main .cards .web, .search .search-container,
+    .header-main .cards .finance, .howdoes .detail_how
+    , .frequently .buttons_frequently, .getintouch .content_get video, .container-content-get{
+        width: 90%;
+    }
+
+    footer{
+        padding: 3rem 1rem;
+        width: 100%;
+    }
+
+    .content_frequently img{
+        width: 95%;
+    }
+
+    .frequently #head_frequently{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .frequently{
+        padding: 2rem 0;
+    }
+
+    .getintouch .content_get{
+        padding: 2rem 0;
+    }
+
+    .getintouch .head_get{
+        font-size: 1.7rem;
+    }
+
+    .content_get .head_offic h1{
+        font-size: 1.3rem;
+    }
+
+}

@@ -1,0 +1,319 @@
+
+.header-main .search{
+    color: white;
+}
+
+.header-main .search .details{
+    text-align: left;
+    width: 90%;
+}
+
+
+.header-main .search .details span{
+    display: flex;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.header-main .search .details span p, .header-main .search .details span a{
+    padding: 0 0.4rem;
+}
+
+.header-main .search .details span a{
+    color: #073c5b;
+    text-decoration: none;
+}
+
+.header-main .search .details span a:hover{
+    color: white;
+}
+
+.header-main .search .details h1{
+    font-size: 3rem;
+}
+
+main .cards_job{
+    width: 100%;
+    /* height: 60vh; */
+    border-radius: 0 0 80px 80px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content:center; */
+    align-items: center;
+    flex-wrap: wrap;
+    /* padding-left: 6.5%; */
+    /* justify-items: center; */
+}
+
+main .cards_job #head_job{
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+}
+
+main .cards_job .web_job{
+    width: 650px;
+    height: 45vh;
+    border-radius: 30px;
+    padding: 2rem;
+    margin: 1.5rem 0.7rem;
+    box-shadow: 1px 1px 30px lightgray;
+    display: flex;
+    align-items: center;
+}
+
+main .cards_job .web_job img{
+    width: 250px;
+    height: 180px;
+    margin-left: -2rem;
+}
+
+
+
+main .cards_job  #head_web_card{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+main .cards_job #head_web_card span{
+    height: 30px;
+    width: 30px;
+    padding-top: 0.4rem;
+    text-align: center;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+}
+main .cards_job .web_job:nth-child(2) span{
+    background-color: #00B0FF;}
+
+
+main .cards_job .web_job:nth-child(3) span{
+    background-color: #F50057;
+}
+
+main .cards_job .web_job:nth-child(4) span{
+    background-color: #F9A826;
+}
+
+main .cards_job .web_job p{
+    margin-bottom: 1rem;
+    width: 100%;
+    font-size: 18px;
+    color: gray;
+}
+
+
+main .cards_job .web_job h1{
+    font-size: 25px;}
+
+main .cards_job .web_job button{
+    border-radius: 30px;
+    padding: 0.7rem 1rem;
+    border-width: 0;
+    color: white;
+    background-color: #80d0c7;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+main .cards_job .nav_page{
+    display: flex;
+    margin: 3rem 0;
+}
+
+main .cards_job .nav_page a{
+    padding: 0.7rem 1.1rem;
+    margin: 0 0.3rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: #ffffff;
+}
+
+main .cards_job .nav_page a:nth-child(1), main .cards_job .nav_page a:nth-child(7){
+    background-color: #f0f8ff;
+}
+
+main .cards_job .nav_page a:nth-child(2){
+    background-color: #80d0c7;
+}
+
+main .cards_job .nav_page a:hover{
+    background-color: #80d0c7;
+}
+
+.main_listing .cards_listing{
+    width: 100%;
+    background-color: #f0f8ff;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    margin-top: 2rem;
+    padding: 5rem 0;
+}
+
+
+.main_listing .cards_listing #head_cards_listing{
+    width: 960px;
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.main_listing .cards_listing .con_card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.main_listing .cards_listing .con_card .web{
+    width: 470px;
+    background-color: white;
+    margin-right: 1rem;
+    box-shadow: 3px 3px 25px rgb(218, 216, 216);
+}
+
+.main_listing .cards_listing .finance{
+    width: 470px;
+    background-color: #fff;
+    
+    background: linear-gradient(to top, rgba(17, 51, 119, 0.7), rgb(128, 208, 199, 0.8)), url(./images/businesswoman-using-tablet-analysis.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main_listing .cards_listing .web, .main_listing .cards_listing .finance{
+    height: 60vh;
+    border-radius: 30px;
+    padding: 2rem;
+}
+
+
+
+.main_listing .cards_listing  #head_web_card{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.main_listing .cards_listing #head_web_card span{
+    height: 30px;
+    width: 30px;
+    padding-top: 0.4rem;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #00B0FF;
+    color: white;
+    font-weight: 600;
+}
+.main_listing .cards_listing .web p{
+    width: 100%;
+    font-size: 20px;
+    color: gray;
+}
+.main_listing .cards_listing .web img{
+    margin-top: 3rem;
+    width: 85%;
+}
+.main_listing .cards_listing .finance .top p{
+    margin-bottom: 3rem;
+    width: 100%;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+.main_listing .cards_listing .finance button{
+    border-radius: 30px;
+    border-width: 0;
+    padding: 0.6em 1.2rem;
+    background-color: #80d0c7;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+.main_listing .cards_listing .finance .icons{
+    display: flex;
+    justify-content: space-between;
+}
+.main_listing .cards_listing .finance .icons div{
+    width: 70%;
+    display: flex;
+    align-items: center;
+}
+
+
+.main_listing .cards_listing .finance .icons a{
+    text-decoration: none;
+    color: white;
+    padding: 1rem;
+}
+
+@media screen and (max-width:990px) {
+    main .cards_job .web_job{
+        flex-direction: column;
+        height: 60vh;
+    }
+
+    .main_listing .cards_listing #head_cards_listing{width: 670px;}
+
+
+    .main_listing .cards_listing .con_card .web{
+        width: 336px;
+        height: 55vh;
+    }
+    
+    .main_listing .cards_listing .con_card .finance{
+        width: 336px;
+    }
+}
+
+
+@media screen and (max-width:780px){
+    .main_listing .cards_job .web_job{
+        height: 70vh;
+        width: 480px;
+    }
+    .main_listing .cards_job .web_job img{
+        width: 90%;
+        height: auto;
+    }
+    .main_listing .cards_listing #head_cards_listing{width: 528px;}
+
+    .main_listing .cards_listing .con_card .web{
+        width: 528px;
+        height: 62vh;
+        margin-bottom: 2rem;
+    }
+    
+    .main_listing .cards_listing .con_card .finance{
+        width: 528px;
+    }
+
+    .main_listing .cards_listing .con_card {
+        flex-direction: column;
+    }
+
+}
+
+
+@media screen and (max-width:580px){
+    .main_listing .cards_job .web_job, .main_listing .cards_listing .con_card .web,.main_listing .cards_listing .con_card .finance, .main_listing .cards_listing #head_cards_listing{
+        width: 90%;
+    }
+    footer{
+        padding: 3rem 1rem;
+        width: 100% !important;
+    }
+
+}
+
+
+
